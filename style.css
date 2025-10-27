@@ -1,0 +1,10 @@
+nav ul li{
+    display: inline;
+    margin-left: 20px;
+    color: white;
+}
+
+nav ul{
+    background-color: black;
+    padding: 15px;
+}
